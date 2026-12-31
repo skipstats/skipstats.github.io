@@ -3,24 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skip Stats · David A. Hirshberg</title>
+<title>Skip Stats</title>
+<meta name="description" content="Courses by David A. Hirshberg at Emory University">
+<link href="https://fonts.googleapis.com/css?family=Raleway:400,300,600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#faf9f4;color:#172d35;font:1rem/1.5 system-ui,sans-serif}
-main{max-width:49rem;margin:auto;padding:clamp(3rem,12vh,9rem) 6vw}
-h1{font:normal clamp(3.6rem,11vw,7rem)/1 Georgia,serif;letter-spacing:-.06em;margin:0 0 1rem}
-h1 span,a:hover,.tag{color:#ac3b17}
-p{margin:0 0 4rem}a{color:inherit;text-underline-offset:.24em}
-nav a{display:grid;grid-template-columns:4em 1fr auto;align-items:baseline;gap:1rem;padding:1.6rem 0;border-top:1px solid #a4ada9;text-decoration:none;font:clamp(1.25rem,3vw,1.85rem)/1.25 Georgia,serif}
-nav{border-bottom:1px solid #a4ada9}.tag{font:600 .95rem monospace}nav a:hover .course{text-decoration:underline}
-@media(max-width:550px){nav a{grid-template-columns:1fr auto;gap:.5rem}.tag{grid-column:1/-1}}
+body{margin:0;background:#fff;color:#222;font:400 1rem/1.6 Raleway,"Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:960px;margin:auto;padding:4rem 1.5rem}
+h1,h2{font-weight:300;letter-spacing:-.05em;margin:0}
+h1{font-size:3rem;line-height:1.2;text-align:center}
+main>p{text-align:center;margin:.75rem 0 3.5rem}
+a{color:#1EAEDB}a:hover{color:#0FA0CE}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem}
+nav a{display:block;color:inherit;text-decoration:none}
+nav img{display:block;width:100%;height:15rem;object-fit:contain}
+h2{font-size:1.75rem;line-height:1.3;margin:1.25rem 0 .5rem;color:#1EAEDB}
+nav a:hover h2,nav a:focus-visible h2{color:#0FA0CE;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+nav p{margin:0 0 .5rem}
+nav .short{color:#555;font-size:.9rem}
+@media(max-width:600px){main{padding:2.5rem 1.25rem}h1{font-size:2.5rem}main>p{margin-bottom:2.5rem}nav{grid-template-columns:1fr;gap:3rem}nav img{height:12rem}}
 </style>
 </head>
 <body><main>
-<h1>Skip Stats<span>.</span></h1>
-<p>Courses by <a href="https://davidahirshberg.bitbucket.io/">David A. Hirshberg</a> at Emory University</p>
+<h1>Skip Stats</h1>
+<p>Courses by <a href="https://dah.ac/">David A. Hirshberg</a> at Emory University</p>
 <nav aria-label="Courses">
-<a href="/pic/"><span class="tag">/pic</span><span class="course">Prediction, Inference, and Causality</span><span aria-hidden="true">↗</span></a>
-<a href="/mlt/"><span class="tag">/mlt</span><span class="course">Machine Learning Theory</span><span aria-hidden="true">↗</span></a>
+<a href="https://qtm285.github.io/">
+<img src="images/pic.svg" alt="">
+<h2>Prediction, Inference, and Causality</h2>
+<p>A two-semester integrated introduction to probability and statistical data analysis.</p>
+<p class="short">skipstats.now/pic</p>
+</a>
+<a href="https://machine-learning-theory.github.io/">
+<img src="images/mlt.svg" alt="">
+<h2>Machine Learning Theory</h2>
+<p>An introduction to machine learning theory and doing data analysis informed by it.</p>
+<p class="short">skipstats.now/mlt</p>
+</a>
 </nav>
 </main></body>
 </html>
